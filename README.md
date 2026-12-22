@@ -36,7 +36,7 @@ Simular um banco digital em aplicação desktop, permitindo que o cliente acesse
 - Git, GitHub e GitHub Desktop
 
 ## Time de desenvolvedores
-- [Nome completo do integrante]
+- Emanoel Leonardo S Oliveira
 
 ## Como executar
 1. Instale o JDK 17 e o MySQL e crie o banco `banksys` com as tabelas `cliente`, `conta` e `transacao`.
